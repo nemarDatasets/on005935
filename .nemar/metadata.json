@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mirror Neuron Study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) dataset from a mirror neuron study examining brain correlates of motor complexity during observed and executed actions. The recordings were collected at Boston University and are shared in BIDS format, mirrored from OpenNeuro.",
-  "methods_description": "Data were collected using functional neuroimaging techniques while participants observed and executed motor actions of varying complexity. The study involved simultaneous recording of brain activity during both action observation and action execution conditions.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 21 participants who observed and executed easy and difficult motor actions. The dataset supports investigation of mirror neuron system activity and how motor complexity modulates brain responses during action observation and execution.",
+  "methods_description": "fNIRS data were recorded in SNIRF format while participants observed and executed actions of low and high motor complexity, with multiple runs per participant.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
     },
     {
       "term": "action execution"
+    },
+    {
+      "term": "Motor Activity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009043"
     }
   ],
   "related_identifiers": [
@@ -81,8 +86,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "1a40e36b23f185340a269a3c3a04344dffa4831b7b8129bcd3a4f3650bb743cf"
+  "source_hash": "7632afa6139571ccf943b503513bae1020a3cdf68ac4137fc11573e9c38e09ea"
 }
